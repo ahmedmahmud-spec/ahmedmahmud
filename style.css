@@ -1,0 +1,215 @@
+body
+{
+
+font-family: Arial;
+margin: 0;
+
+}
+header
+{
+
+background: #016b3e;
+padding: 20px 0;
+text-align: center;
+
+}
+
+header h1 
+{
+
+font-size: 32px;
+color: white;
+margin: 0;
+text-shadow: 2px 2px 5px black;
+
+}
+
+nav
+ {
+
+background-color: #e0e0e0;
+text-align: center;
+padding: 10px 0px;      
+     
+}
+
+nav a 
+{
+
+text-decoration: none;
+color: #333;
+font-weight: bold;
+font-size: 18px;
+padding: 10px;
+    
+}
+
+nav a:hover
+ {
+
+color: #00cc66;
+border-bottom: 2px solid green;
+ transition: 0.4s;
+
+}
+
+main
+{
+
+padding: 20px;
+min-height: 70vh
+
+}
+
+
+main p 
+{
+
+font-size: 28px;
+font-weight: bold;
+text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.51);
+font-family: Georgia, 'Times New Roman', Times, serif;
+color: #2c3e50;
+letter-spacing: 1px;
+margin  :0 0 20px;
+text-align: center;
+
+}
+
+.Pi-img 
+{
+   
+display: block;
+max-width: 100%; 
+width: 600px;    
+border-radius: 15px;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.20);
+margin: auto;  
+
+}
+
+
+table 
+
+{
+
+width: 70%;
+margin: 20px auto;
+border-collapse: collapse;
+background-color: #fff;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+border-radius: 15px;
+
+}
+
+th, td 
+
+{
+
+padding: 15px;
+text-align: center;
+
+}
+
+th 
+
+{
+
+ background-color: #2e7d32;
+color: white;
+font-size: 16px;
+
+}
+
+tr:nth-child(odd)
+{
+
+background-color: #f2f2f2;
+
+}
+
+tr:hover 
+{
+
+background-color: #e8f5e9;
+transition: 0.3s;
+
+}
+
+
+form {
+
+max-width: 450px;
+margin: 50px auto;
+padding-top: 15px;
+padding-right: 20px;
+background-color: whitesmoke;
+}
+
+input, textarea
+{
+
+width: 100%;
+margin-bottom: 20px;
+padding: 8px;
+
+
+}
+
+button
+{
+
+display: block;
+width: 200px;
+margin: -10px auto 0 auto ;
+padding: 10px;
+background-color: #016b3e;
+color: white
+
+
+}
+
+button:hover
+{
+
+
+background-color: #0eba55;
+
+
+
+
+}
+
+
+label
+
+{
+
+display: block;
+font-family: Georgia, 'Times New Roman', Times, serif;
+color: #2c3e50;
+letter-spacing: 1px;
+padding-bottom: 5px;
+
+
+
+
+
+}
+
+
+
+
+
+footer {
+
+   
+    background: #333;
+    color: white;
+    text-align: center;
+    margin-bottom: auto;
+    padding: 10px;
+
+
+}
+
